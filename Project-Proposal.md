@@ -3,9 +3,10 @@ A 'Quantum Chess' is based on the classical chess game that has some extra featu
 
 ## User Stories
 #### Basic functionality
-- Chess: <div style="text-align: right">(difficulty points go here)</div>
-- Quantum: 
-- Power-Ups: 
+Feature | Difficulty Points
+- Chess: | (difficulty points go here)
+- Quantum: | 
+- Power-Ups: | 
 ####  Additional Features
 - Background Music: 
 - Save/Load: 
