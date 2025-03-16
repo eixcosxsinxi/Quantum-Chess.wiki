@@ -3,7 +3,7 @@ A 'Quantum Chess' is based on the classical chess game that has some extra featu
 
 ## User Stories
 #### Basic functionality
-- [ ] Chess: (difficulty points go here)
+- [X] Chess: (difficulty points go here)
 - [ ] Quantum: 
 - [ ] Power-Ups: 
 ####  Additional Features
