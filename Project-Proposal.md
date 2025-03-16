@@ -4,12 +4,14 @@ A 'Quantum Chess' is based on the classical chess game that has some extra featu
 ## User Stories
 #### Basic functionality
 Feature | Description | Difficulty Points
-- Chess: This is the base functionality of regular chess
-- Quantum Split: This is the feature that lets a player split his pieces in a "quantum" way
-- Quantum Entanglement: This lets players connect two pieces as one that move in the same way
-- Power-Ups: This will allow players to play different "styles" using power-ups
+- Chess: This is the base functionality of regular chess: 
+- Quantum Split: This is the feature that lets a player split his pieces in a "quantum" way: 
+- Quantum Entanglement: This lets players connect two pieces as one that move in the same way: 
+- Power-Ups: This will allow players to play different "styles" using power-ups: 
 ####  Additional Features
-- Background Music: We don't know what song we will play yet but it should match an exciting chess round
-- Save/Load: So players can stop and resume a game
-- Set the board up however you want at the beginning (cheat mode): This also lets players play other interesting versions of chess
-- Scores (similar to ELO rating): 
+- Background Music: We don't know what song we will play yet but it should match an exciting chess round: 
+- Save/Load: So players can stop and resume a game: 
+- Set the board up however you want at the beginning (cheat mode): This also lets players play other interesting versions of chess: 
+- Scores (similar to ELO rating): Will go up/down according to the difference in scores between two players with all players starting at 100: 
+
+## Title Screen Sketch
