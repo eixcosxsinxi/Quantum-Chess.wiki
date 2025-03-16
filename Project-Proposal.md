@@ -4,7 +4,7 @@ A 'Quantum Chess' is based on the classical chess game that has some extra featu
 ## User Stories
 #### Basic functionality
 Feature | Description | Difficulty Points
-Chess: (difficulty points go here) | |
+Chess: (difficulty points go here) | Regular chess | 20
 Quantum Split: | |
 Quantum Entanglement: | | 
 Power-Ups: | |
