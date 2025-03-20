@@ -16,3 +16,4 @@ Feature | Description | Difficulty Points
 
 ## Title Screen Sketch
 ![Project Photo]app/src/main/resources/TeamProjectPhoto.jpg
+![image](https://github.com/user-attachments/assets/5227910b-0948-45c8-ad59-662a8b336d09)
