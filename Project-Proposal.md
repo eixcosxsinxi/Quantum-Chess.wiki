@@ -15,5 +15,4 @@ Feature | Description | Difficulty Points
 - Scores (similar to ELO rating): Will go up/down according to the difference in scores between two players with all players starting at 100: 
 
 ## Title Screen Sketch
-![Project Photo]app/src/main/resources/TeamProjectPhoto.jpg
 ![image](https://github.com/user-attachments/assets/5227910b-0948-45c8-ad59-662a8b336d09)
