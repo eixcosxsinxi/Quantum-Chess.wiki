@@ -3,7 +3,7 @@
 - Wesley - 16
 - Bob - 15
 
-- [ ] Chess Design - 4
+- [X] Chess Design - 4
 - [ ] Observer - 4
 - [ ] Chess Logic - 5
 - [ ] Music - 2
