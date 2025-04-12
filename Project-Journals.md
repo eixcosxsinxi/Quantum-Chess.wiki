@@ -1,6 +1,6 @@
 ### Bob
 
-|Date|What I do|Time spent|
+|Date|What I did|Time spent|
 |------|---|---|
 |2025.04.09|Media|30m|
 
@@ -9,3 +9,7 @@
 
 
 ### Wesley
+
+|Date|What I did|Time spent|
+|------|---|---|
+|2025.04.11|Setup|2hr|
