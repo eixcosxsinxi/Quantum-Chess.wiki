@@ -13,3 +13,4 @@
 |Date|What I did|Time spent|
 |------|---|---|
 |2025.04.11|Setup|2hr|
+|2025.04.12|Observer/Logic|2hr|
