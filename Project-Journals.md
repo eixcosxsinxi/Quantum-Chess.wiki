@@ -1,4 +1,5 @@
 ### Bob
+# Total: 30 minutes
 
 |Date|What I did|Time spent|
 |------|---|---|
@@ -7,8 +8,8 @@
 
 
 
-
 ### Wesley
+# Total: 6 hours, 30 minutes
 
 |Date|What I did|Time spent|
 |------|---|---|
