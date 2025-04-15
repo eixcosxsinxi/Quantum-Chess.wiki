@@ -4,9 +4,9 @@
 - Bob - 15
 
 - [ ] Chess Design - 4
-- [ ] Observer - 4
+- [X] Observer - 4
 - [ ] Chess Logic - 5
-- [ ] Music - 2
+- [X] Music - 2
 - [ ] Quantum - 2
 - [ ] Save State - 4
 - [ ] Load State - 4
