@@ -7,7 +7,7 @@
 - [X] Observer - 4
 - [X] Chess Logic - 5
 - [X] Music - 2
-- [ ] Quantum - 2
+- [X] Quantum - 2
 - [ ] Save State - 4
 - [ ] Load State - 4
 - [ ] Powerups - 3
